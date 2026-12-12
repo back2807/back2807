@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @back2807
-- 👀 I’m interested in content creation, digital marketing and game
-- 🌱 I’m currently learning coding game app
-- 💞️ I’m looking to collaborate on app development 
-- 📫 How to reach me: bachct.tbc@gmail.com
+👋 Hi, I’m @back2807
+👀 I’m interested in content creation, digital marketing and game
+🌱 I’m currently learning coding game app
+💞️ I’m looking to collaborate on app development 
+📫 How to reach me: bachct.tbc@gmail.com
 
 <!---
 back2807/back2807 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
